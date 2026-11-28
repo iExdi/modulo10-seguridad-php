@@ -1,0 +1,20 @@
+{
+    "name": "iexdi/modulo10-seguridad-php",
+    "description": "Ejercicios del Modulo 10 - Seguridad Web con PHP",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Iexdi\\Modulo10SeguridadPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Angel Adrian Mendoza Gutierrez",
+            "email": "angelmendozagutierrez@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "psy/psysh": "^0.12.24"
+    }
+}

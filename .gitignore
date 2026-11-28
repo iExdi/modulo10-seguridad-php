@@ -1,0 +1,30 @@
+# Dependencias y paquetes
+/vendor/
+/node_modules/
+
+# Entorno y credenciales
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Logs, caché y temporales
+*.log
+*.cache
+/storage/logs/
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/bootstrap/cache/*
+
+# Archivos compilados o generados
+/public/build/
+/public/hot
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

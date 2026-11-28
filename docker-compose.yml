@@ -1,0 +1,56 @@
+name: modulo-10
+
+services:
+  mod10-phpsec:
+    image: danielbg1409/web-php-8.5:latest
+    container_name: webserver
+    hostname: modulo10.hostname
+    networks:
+      - mod10-net
+    ports:
+      - "80:80"
+    volumes:
+      - ./:/var/www/html
+    environment:
+      TZ: America/Mexico_City
+
+  postgres-18:
+    image: postgres:18
+    container_name: postgres-18
+    hostname: postgres-18.hostname
+    networks:
+      - mod10-net
+    ports:
+      - "5432:5432"
+    volumes:
+      - v-postgres-18:/var/lib/postgresql
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: Password123.
+      TZ: America/Mexico_City
+
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: mailpit
+    hostname: mailpit.hostname
+    networks:
+      - mod10-net
+    restart: unless-stopped
+    ports:
+      - "8025:8025"
+      - "1025:1025"
+    volumes:
+      - v-mailpit:/data
+    environment:
+      TZ: America/Mexico_City
+
+networks:
+  mod10-net:
+    name: mod10-net
+    driver: bridge
+
+volumes:
+  v-postgres-18:
+    name: v-postgres-18
+  v-mailpit:
+    name: v-mailpit
