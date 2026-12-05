@@ -11,6 +11,7 @@ $parametros = [
     'session.cookie_domain',
     'session.cookie_partitioned',
     'session.cookie_path',
+    'session.gc_maxlifetime',
 ];
 
 # Devuelve el valor como lo muestra var_dump(), por ejemplo: string(1) "1"
